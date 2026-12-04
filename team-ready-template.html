@@ -5,7 +5,7 @@
   <!-- TEAM-DATA START: the setup bot replaces ONLY the JSON inside the next <script> tag (see software-factory-launcher.md, section 1.9). -->
   <script id="team-data" type="application/json">
 {
- "_readme": "Fill every FILL: value from what was ACTUALLY created. Keep every bot: all ten are required, and one that failed to build stays, with a todo for it. Leave out rooms that weren't created. No secrets. Valid JSON only. shape: blob pebble bean egg squircle tablet capsule cylinder hex gem crystal wedge shield dome arch cloud teardrop leaf square sparkle clover flower heart house star. color: black brown red orange yellow green cyan blue violet magenta gray.",
+ "_readme": "Fill every FILL: value from what was ACTUALLY created. Keep every bot: all eight are required, and one that failed to build stays, with a todo for it. Leave out rooms that weren't created. No secrets. Valid JSON only. shape: blob pebble bean egg squircle tablet capsule cylinder hex gem crystal wedge shield dome arch cloud teardrop leaf square sparkle clover flower heart house star. color: black brown red orange yellow green cyan blue violet magenta gray.",
  "team": {
   "name": "FILL: team name, e.g. Software Factory",
   "title": "Grok Bot",
@@ -39,34 +39,10 @@
    "note": "FILL: what is missing, or empty string"
   },
   {
-   "key": "int",
+   "key": "ce",
    "name": "FILL: bot name exactly as created",
    "id": "FILL: agent id from CreateAgent, or empty string",
-   "role": "integrations",
-   "shape": "FILL: avatar shape as set",
-   "color": "FILL: avatar color as set",
-   "job": "FILL: one-liner",
-   "does": "FILL: one or two sentences from its description",
-   "routines": [
-    {
-     "name": "FILL: routine name as created",
-     "trigger": "FILL: trigger / schedule in plain words"
-    }
-   ],
-   "handoffs": [
-    "FILL: keys of bots it hands work to"
-   ],
-   "ask": [
-    "FILL: an example question to ask it"
-   ],
-   "smoke": "FILL: PASS/FAIL + one line of evidence",
-   "note": "FILL: what is missing, or empty string"
-  },
-  {
-   "key": "cu",
-   "name": "FILL: bot name exactly as created",
-   "id": "FILL: agent id from CreateAgent, or empty string",
-   "role": "computer use",
+   "role": "connections expert",
    "shape": "FILL: avatar shape as set",
    "color": "FILL: avatar color as set",
    "job": "FILL: one-liner",
@@ -183,30 +159,6 @@
    "note": "FILL: what is missing, or empty string"
   },
   {
-   "key": "fe",
-   "name": "FILL: bot name exactly as created",
-   "id": "FILL: agent id from CreateAgent, or empty string",
-   "role": "features",
-   "shape": "FILL: avatar shape as set",
-   "color": "FILL: avatar color as set",
-   "job": "FILL: one-liner",
-   "does": "FILL: one or two sentences from its description",
-   "routines": [
-    {
-     "name": "FILL: routine name as created",
-     "trigger": "FILL: trigger / schedule in plain words"
-    }
-   ],
-   "handoffs": [
-    "FILL: keys of bots it hands work to"
-   ],
-   "ask": [
-    "FILL: an example question to ask it"
-   ],
-   "smoke": "FILL: PASS/FAIL + one line of evidence",
-   "note": "FILL: what is missing, or empty string"
-  },
-  {
    "key": "si",
    "name": "FILL: bot name exactly as created",
    "id": "FILL: agent id from CreateAgent, or empty string",
@@ -289,16 +241,9 @@
   },
   "support": [
    {
-    "bot": "cu",
+    "bot": "ce",
     "links": [
      "ci",
-     "prw"
-    ],
-    "what": "FILL: ..."
-   },
-   {
-    "bot": "int",
-    "links": [
      "prw",
      "pm"
     ],
@@ -309,11 +254,6 @@
     "links": [
      "pm"
     ],
-    "what": "FILL: ..."
-   },
-   {
-    "bot": "fe",
-    "links": [],
     "what": "FILL: ..."
    },
    {
